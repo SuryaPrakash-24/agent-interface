@@ -3,6 +3,6 @@ langgraph
 langchain
 langchain-anthropic
 langchain-core
-duckduckgo-search
+ddgs
 python-dotenv
 typing-extensions
