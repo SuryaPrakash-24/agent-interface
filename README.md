@@ -155,6 +155,9 @@ streamlit run app.py
 
 ## Demo
 
+https://github.com/user-attachments/assets/6b504163-eb9d-40f7-9ac4-c39ed88dfffc
+
+
 ---
 
 ## License
