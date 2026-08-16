@@ -1,10 +1,12 @@
 # Multi-Agent Research & Writing Interface (LangGraph + Claude + Streamlit)
 
-A specialized multi-agent workflow that dynamically classifies user prompts, routes tasks to dedicated specialist agents (Researcher vs. Writer), and delivers structured responses through an interactive Streamlit UI.
+A specialized multi-agent workflow that dynamically classifies user prompts, routes tasks to dedicated specialist agents (Researcher vs. Writer), and delivers structured responses through an interactive Streamlit UI. 
 
 The project includes one tool:
 
 - **Web Search** — fetches recent web snippets using DuckDuckGo (no API key required).
+
+You can see and test the live app [here](https://agent-interface.streamlit.app/).
 
 ---
 
