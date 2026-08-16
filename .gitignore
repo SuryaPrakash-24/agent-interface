@@ -1,0 +1,19 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+
+# Streamlit local settings
+.streamlit/
+
+# IDE & OS cache
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

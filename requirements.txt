@@ -1,0 +1,8 @@
+streamlit
+langgraph
+langchain
+langchain-anthropic
+langchain-core
+duckduckgo-search
+python-dotenv
+typing-extensions
